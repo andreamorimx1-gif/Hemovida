@@ -1,0 +1,39 @@
+{
+  "donor_id": "550e8400-e29b-41d4-a716-446655440000",
+  "volume_ml": 450,
+  "collected_at": "2026-12-02T14:30:00-03:00",
+  "bag_code": "BOLSA-20261202-00019"
+}
+
+{
+  "donation": {
+    "id": "9f8e7d6c-5b4a-3210-fedc-ba9876543210",
+    "donor_id": "550e8400-e29b-41d4-a716-446655440000",
+    "volume_ml": 450,
+    "collected_at": "2026-12-02T14:30:00-03:00",
+    "status": "CONCLUIDA"
+  },
+  "blood_bags": [
+    {
+      "id": "11223344-5566-7788-99aa-bbccddeeff00",
+      "bag_code": "BOLSA-20261202-00019",
+      "donation_id": "9f8e7d6c-5b4a-3210-fedc-ba9876543210",
+      "donor_id": "550e8400-e29b-41d4-a716-446655440000",
+      "volume_ml": 450,
+      "status": "COLETADA"
+    }
+  ]
+}
+
+{
+  "donation_id": "9f8e7d6c-5b4a-3210-fedc-ba9876543210",
+  "donor_id": "550e8400-e29b-41d4-a716-446655440000",
+  "blood_bags": [
+    {
+      "id": "11223344-5566-7788-99aa-bbccddeeff00",
+      "bag_code": "BOLSA-20261202-00019",
+      "volume_ml": 450,
+      "status": "COLETADA"
+    }
+  ]
+}
