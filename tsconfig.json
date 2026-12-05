@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
 "compilerOptions": {
 "target": "ES2022",
 "module": "ES2022",
@@ -9,4 +10,21 @@
 "declaration": false,
 "declarationMap": false
 }
+=======
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "sourceMap": false,
+    "declaration": false,
+    "declarationMap": false
+  },
+  "include": ["src/**/*"]
+>>>>>>> 23fbd6462ec5335d31c6b0fba8fd83bff3a16fc9
 }
