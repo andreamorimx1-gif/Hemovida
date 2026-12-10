@@ -346,6 +346,10 @@ td {
     background-color: #EFEFEF;
     color: #666666;
 }
+.badge-descartada {
+    background-color: #FDECEA;
+    color: #e67b7b;
+}
 
 .btn-action {
     padding: 6px 12px;
